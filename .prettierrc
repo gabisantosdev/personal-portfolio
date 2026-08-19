@@ -1,0 +1,13 @@
+{
+  "vueIndentScriptAndStyle": false,
+  "tabWidth": 2,
+  "singleQuote": true,
+  "semi": false,
+  "printWidth": 80,
+  "htmlWhitespaceSensitivity": "ignore",
+  "objectWrap": "collapse",
+  "bracketSpacing": true,
+  "arrowParens": "always",
+  "useTabs": false,
+  "trailingComma": "es5"
+}

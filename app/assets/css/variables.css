@@ -1,0 +1,31 @@
+:root {
+  --color-gabriel-dark: #141415;
+  --color-gabriel-black: #0a0a0b;
+  --color-gabriel-white: #f5f5f0;
+  --color-gabriel-grey: #8d8d9a;
+  --color-gabriel-grey-dark: #212126;
+  --color-gabriel-highlight: #4657ea;
+
+  --font-h1: clamp(2.5rem, 3vw, 4rem);
+  --font-h2: clamp(1rem, 0.8vw, 1.5rem);
+  --font-h3: clamp(1rem, 0.8vw, 1.5rem);
+
+  --font-body-xl: 2rem;
+  --font-body-lg: 1.5rem;
+  --font-body: 1rem;
+
+  --font-button: 1.5rem;
+
+  --space-1: 1rem;
+  --space-2: 1.25rem;
+  --space-3: 2rem;
+  --space-4: 2.5rem;
+  --space-5: 4rem;
+  --space-6: 11.25rem;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 2rem;
+  --radius-xs: 9999px;
+
+  --transition-smooth-1: 200ms ease-in-out;
+}

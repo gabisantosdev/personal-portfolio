@@ -1,0 +1,13 @@
+@import url(./reset.css);
+@import url(./typography.css);
+@import url(./variables.css);
+@import url(./utils.css);
+
+* {
+  font-family: 'Open Runde', sans-serif;
+}
+
+body {
+  background-color: var(--color-gabriel-black);
+  color: var(--color-gabriel-white);
+}
